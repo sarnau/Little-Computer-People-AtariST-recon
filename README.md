@@ -1,4 +1,4 @@
-# Little Computer People — Atari ST Reverse Engineering
+# Little Computer People — Atari ST Recon
 
 **LCP.PRG** is the main executable for *Little Computer People* on the Atari ST, a life-simulation game originally developed by Activision (Rich Gold, David Crane) and released in 1985. The player observes and interacts with a virtual character — the "Little Computer Person" — who lives inside a three-story house displayed on screen.
 
